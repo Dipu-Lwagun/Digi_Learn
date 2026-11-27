@@ -1,34 +1,39 @@
+
 export const colors = {
   // Brand Colors
-  primary: '#14532D',
-  secondary: '#166534',
-  accent: '#22C55E',
+  primary: "#14532D",
+  secondary: "#166534",
+  accent: "#22C55E",
+  gradientblak: "#03210F",
+  brandDark: "#10241A",
 
   // Background Colors
-  background: '#FFFFFF',
-  backgroundLight: '#F0FDF4',
-  surface: '#F8FAFC',
-  gradientblak:'#03210F',
+  background: "var(--app-background)",
+  backgroundLight: "var(--app-background-light)",
+  surface: "var(--app-surface)",
+  section: "var(--app-section)",
+  card: "var(--app-card)",
 
   // Text Colors
-  heading: '#10241A',
-  subheding:'#B6F23A',
-  text: '#0E8A33',
-  muted: '#94A3B8',
-  white: '#FFFFFF',
-  footerwhite: '#CFE9D8',
+  heading: "var(--app-heading)",
+  subheding: "#B6F23A",
+  subheading: "#B6F23A",
+  text: "var(--app-body)",
+  bodyText: "var(--app-text)",
+  muted: "var(--app-muted)",
+  white: "#FFFFFF",
+  footerwhite: "#CFE9D8",
 
   // UI Colors
-  border: '#E2E8F0',
-  success: '#16A34A',
-  danger: '#DC2626',
-  warning: '#F59E0B',
-  info: '#E3F6E9',
+  border: "var(--app-border)",
+  input: "var(--app-input)",
+  success: "#16A34A",
+  danger: "#DC2626",
+  warning: "#F59E0B",
+  info: "#E3F6E9",
 
   // Button Colors
-  button: '#166534',
-  buttonHover: '#14532D',
-  secondaryButton: '#B6F23A',
-  
-
-}
+  button: "#166534",
+  buttonHover: "#14532D",
+  secondaryButton: "#B6F23A",
+};

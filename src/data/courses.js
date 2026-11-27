@@ -1,5 +1,19 @@
 import Digitalmarketing from "../assets/courseimage/digital-marketing.jpeg";
 import Webdesign from "../assets/courseimage/web.jpeg";
+import AI from "../assets/courseimage/ai.jpg";
+import Mobile from "../assets/courseimage/mobile.jpg";
+import Python from "../assets/courseimage/Python.jpg";
+import Graphic from "../assets/courseimage/Graphic.jpg";
+import Video from "../assets/courseimage/Video.jpg";
+import WordPress from "../assets/courseimage/wordpress.jpg";
+import SEO from "../assets/courseimage/seo.jpg";
+import DataAnalytics from "../assets/courseimage/dataanalytics.jpg";
+import UIUX from "../assets/courseimage/uiux.jpg";
+import Cyber from "../assets/courseimage/cyber.jpg";
+import Freelancing from "../assets/courseimage/freelancing.jpg";
+import Tally from "../assets/courseimage/tally.jpg";
+
+
 
 const commonFeatures = [
   "Practical projects",
@@ -32,7 +46,7 @@ export const courses = [
   {
     id: "ai-tools-prompt-engineering",
     name: "AI Tools & Prompt Engineering",
-    image: Digitalmarketing,
+    image: AI,
     duration: "15 Days",
     price: 9999,
     description: "Master generative AI workflows, effective prompt design, and productivity automation tools.",
@@ -68,7 +82,7 @@ export const courses = [
   {
     id: "app-development",
     name: "App Development",
-    image: Digitalmarketing,
+    image: Mobile,
     duration: "1 Month",
     price: 14900,
     description: "Build cross-platform mobile applications with modern UI components, APIs, and state management.",
@@ -86,7 +100,7 @@ export const courses = [
   {
     id: "python-programming",
     name: "Python Programming",
-    image: Digitalmarketing,
+    image: Python,
     duration: "2 Months",
     price: 24900,
     description: "Learn core Python syntax, object-oriented programming, data structures, and scripting.",
@@ -104,7 +118,7 @@ export const courses = [
   {
     id: "graphic-design",
     name: "Graphic Design",
-    image: Digitalmarketing,
+    image: Graphic,
     duration: "2 Months",
     price: 17900,
     description: "Master Adobe Photoshop, Illustrator, branding, typography, and social media visual design.",
@@ -122,7 +136,7 @@ export const courses = [
   {
     id: "video-editing",
     name: "Video Editing",
-    image: Digitalmarketing,
+    image: Video,
     duration: "2 Months",
     price: 24900,
     description: "Learn professional video cutting, color grading, motion graphics, and audio mixing.",
@@ -140,7 +154,7 @@ export const courses = [
   {
     id: "wordpress-development",
     name: "WordPress Development",
-    image: Digitalmarketing,
+    image: WordPress,
     duration: "2 Months",
     price: 17900,
     description: "Build and customize dynamic websites, themes, plugins, and e-commerce stores using WordPress.",
@@ -158,7 +172,7 @@ export const courses = [
   {
     id: "seo",
     name: "SEO",
-    image: Digitalmarketing,
+    image: SEO,
     duration: "15 Days",
     price: 9999,
     description: "Learn keyword research, on-page and off-page optimization, technical SEO, and search ranking strategies.",
@@ -176,7 +190,7 @@ export const courses = [
   {
     id: "data-analytics-excel-power-bi",
     name: "Data Analytics – Excel & Power BI",
-    image: Digitalmarketing,
+    image: DataAnalytics,
     duration: "2 Months",
     price: 24900,
     description: "Analyze business data, build interactive dashboards, and create reports using Excel and Power BI.",
@@ -194,7 +208,7 @@ export const courses = [
   {
     id: "ui-ux-design",
     name: "UI/UX Design",
-    image: Digitalmarketing,
+    image: UIUX,
     duration: "2 Months",
     price: 24900,
     description: "Design user-centered interfaces, wireframes, design systems, and interactive prototypes in Figma.",
@@ -212,7 +226,7 @@ export const courses = [
   {
     id: "cyber-security",
     name: "Cyber Security",
-    image: Digitalmarketing,
+    image: Cyber,
     duration: "2 Months",
     price: 17900,
     description: "Learn network security fundamentals, vulnerability assessment, ethical hacking, and threat protection.",
@@ -230,7 +244,7 @@ export const courses = [
   {
     id: "freelancing-upwork-training",
     name: "Freelancing & Upwork Training",
-    image: Digitalmarketing,
+    image: Freelancing,
     duration: "2 Months",
     price: 14900,
     description: "Learn profile optimization, proposal writing, client communication, and earning on Upwork.",
@@ -248,7 +262,7 @@ export const courses = [
   {
     id: "tally-with-accounting",
     name: "Tally with Accounting",
-    image: Digitalmarketing,
+    image: Tally,
     duration: "3 Months",
     price: null,
     description: "Learn computerized accounting, inventory management, VAT/taxation, and financial reporting in Tally.",

@@ -1,78 +1,133 @@
+
 import React from "react";
 import Breadcrumb from "../components/Breadcrumb";
-import Logo from "../assets/logo.png";
 import { Choose } from "../data/choose";
 import FAQ from "../components/FAQ";
 import { workpath } from "../data/workpath";
 
 const WhyChooseUs = () => {
   return (
-    <>
-      <main>
-        <section className="h-[299px] w-full bg-linear-to-r from-[#03210F] to-accent flex flex-col gap-4 p-20 justify-center">
-          <Breadcrumb />
+    <main className="bg-background text-text transition-colors duration-300">
 
-          <h1 className="font-extrabold leading-[1.2] text-6xl text-white">
-            Why choose Digi Learn?{" "}
-          </h1>
-          <p className="text-white font-light text-[16px]">
-            Practical learning, expert mentors, a certificate and job support -
-            all in one place.
-          </p>
-        </section>
-        <section className="py-20">
-          {Choose.map((Choose, index) => (
+      {/* Banner Section */}
+      <section className="min-h-[299px] w-full bg-linear-to-r from-gradient-black to-accent dark:to-primary flex flex-col gap-4 justify-center px-4 sm:px-6 md:px-10 lg:px-20 py-10">
+
+        <Breadcrumb />
+
+        <h1 className="font-heading font-extrabold leading-tight text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-white">
+          Why choose Digi Learn?
+        </h1>
+
+        <p className="text-white font-light text-sm md:text-base leading-relaxed">
+          Practical learning, expert mentors, a certificate and job support -
+          all in one place.
+        </p>
+
+      </section>
+
+      {/* Why Choose Us Section */}
+      <section className="bg-background py-10 md:py-16 lg:py-20 transition-colors duration-300">
+
+        <div className="flex flex-col gap-10 md:gap-14 lg:gap-16 px-4 sm:px-6 md:px-10 lg:px-20">
+
+          {Choose.map((item, index) => (
             <div
-              key={index.id}
-              className={`flex justify-around items-center py-5 mx-20 ${index % 2 === 0 ? "flex-row" : "flex-row-reverse"}`}
+              key={item.id ?? index}
+              className={`flex flex-col justify-between items-center gap-6 md:gap-8 lg:gap-12 ${
+                index % 2 === 0
+                  ? "lg:flex-row"
+                  : "lg:flex-row-reverse"
+              }`}
             >
-              <div className=" bg-primary w-[40%] h-65  rounded-[10px] flex justify-center items-center">
+
+              {/* Image Section */}
+              <div className="bg-primary w-full lg:w-[40%] h-52 sm:h-60 md:h-70 lg:h-65 rounded-[20px] overflow-hidden flex justify-center items-center group">
+
                 <img
-                  src={Choose.image}
-                  alt=""
-                  className=" rounded-[10px] h-65 w-full "
+                  src={item.image}
+                  alt={item.title}
+                  loading="lazy"
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
+
               </div>
-              <div className="w-[50%] ">
-                <p className="bg-subheading p-2 w-10 text-center justify-center items-center rounded-full font-bold">
-                  {Choose.id}
-                </p>
-                <h2 className="text-black font-bold text-lg leading-[2]">
-                  {Choose.title}
-                </h2>
-                <p className="text-primary font-medium text-[14px] uppercase ">
-                  {Choose.description}
-                </p>
-              </div>
-            </div>
-          ))}
-        </section>
-        <section className="bg-heading py-20">
-          <div className="text-center  ">
-            <h2 className="text-subheading text-sm font-bold ">HOW IT WORKS</h2>
-            <p className="text-white font-bold text-5xl mt-4">
-              Your path in 4 steps
-            </p>
-          </div>
-          <div className="flex justify-around mt-10 px-10" >
-            {workpath.map((item, index) => (
-              <div key={index} className="bg-primary p-5  flex flex-col gap-2 rounded-[10px] w-[20%] ">
-                <h2 className=" text-subheading text-3xl font-extrabold">{item.id}</h2>
-                <h2 className="text-white font-bold text-lg">
+
+              {/* Content Section */}
+              <div className="w-full lg:w-[50%] min-w-0">
+
+                <span className="bg-subheading text-brand-dark h-10 w-10 flex justify-center items-center rounded-full font-bold text-base">
+                  {item.id}
+                </span>
+
+                <h2 className="text-heading font-heading font-bold text-xl md:text-2xl lg:text-3xl leading-tight mt-4">
                   {item.title}
                 </h2>
-                <article className="font-normal text-[#CFE9D8] text-base">
-                  {item.discription}
-                </article>
+
+                <p className="text-body font-medium text-sm md:text-base leading-relaxed mt-3 uppercase">
+                  {item.description}
+                </p>
+
               </div>
-            ))}
-          </div>
-        </section>
-        <section className="bg-[#CFE9D8]">
-          <FAQ />
-        </section>
-      </main>
-    </>
+
+            </div>
+          ))}
+
+        </div>
+
+      </section>
+
+      {/* How It Works Section */}
+      <section className="bg-brand-dark dark:bg-gradient-black py-10 md:py-16 lg:py-20 transition-colors duration-300">
+
+        {/* Section Heading */}
+        <div className="text-center px-4">
+
+          <p className="text-subheading text-sm font-bold">
+            HOW IT WORKS
+          </p>
+
+          <h2 className="text-white font-heading font-bold text-3xl sm:text-4xl lg:text-5xl leading-tight mt-4">
+            Your path in 4 steps
+          </h2>
+
+        </div>
+
+        {/* Work Path Cards */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 mt-8 md:mt-10 px-4 sm:px-6 md:px-10 lg:px-20">
+
+          {workpath.map((item, index) => (
+            <div
+              key={item.id ?? index}
+              className="bg-primary border border-accent/20 p-5 md:p-6 flex flex-col gap-3 rounded-[10px] w-full min-w-0 shadow-md hover:border-accent transition-colors duration-300"
+            >
+
+              <span className="text-subheading text-3xl md:text-4xl font-extrabold">
+                {item.id}
+              </span>
+
+              <h3 className="text-white font-bold text-lg md:text-xl">
+                {item.title}
+              </h3>
+
+              <p className="font-normal text-[#CFE9D8] text-sm md:text-base leading-relaxed">
+                {item.discription}
+              </p>
+
+            </div>
+          ))}
+
+        </div>
+
+      </section>
+
+      {/* FAQ Section */}
+      <section className="bg-section transition-colors duration-300">
+
+        <FAQ />
+
+      </section>
+
+    </main>
   );
 };
 
